@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="C Değeri Hesaplama" android:textColor="@color/text_primary" android:textSize="24sp" android:textStyle="bold"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/card_bg" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hücre kapasitesi (mAh)" android:textColor="@color/text_secondary"/>
+            <EditText android:id="@+id/etCellMah" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/input_bg" android:hint="3200" android:inputType="number" android:padding="12dp" android:textColor="@color/text_primary" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="C değeri" android:textColor="@color/text_secondary"/>
+            <EditText android:id="@+id/etCValue" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/input_bg" android:hint="2" android:inputType="numberDecimal" android:padding="12dp" android:textColor="@color/text_primary" />
+            <Button android:id="@+id/btnCalculateC" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/button_bg" android:text="Hesapla" android:textColor="@color/text_primary"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/card_bg" android:orientation="vertical" android:padding="16dp">
+            <TextView android:id="@+id/tvCResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sonuç burada görünecek" android:textColor="@color/text_primary"/>
+            <ProgressBar android:id="@+id/progressCurrent" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:max="100" android:progressTint="@color/accent_orange"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
